@@ -36,6 +36,7 @@ a:hover{
 
 
 
+
 .sec1{
     padding: 50px 40px;
     display: flex;
@@ -58,4 +59,33 @@ a:hover{
     border-radius: 8px;
     font-weight: 1000;
     color: white;
+}
+
+
+.sec2{
+    padding-bottom: 40px;
+}
+.sec2 h2{
+    text-align: center;
+    font-weight: bolder;
+    font-size: 28px;
+    padding-top: 40px;
+}
+.sec2 .projects{
+    padding-top: 30px;
+    display: flex;
+    justify-content: space-evenly;
+}
+.sec2 .project{
+    color:gray;
+    height: auto;
+    width: 175px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+.sec2 .project img{
+    border: 5px solid rgb(0, 162, 255);
+    border-radius: 16px;
 }
