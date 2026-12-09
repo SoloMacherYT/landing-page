@@ -110,3 +110,32 @@ a:hover{
     margin-top: 10px;
     text-align: right;
 }
+
+.sec4{
+    justify-items: center;
+}
+.sec4 .container{
+    gap: 150px;
+    background: rgb(0, 132, 255);
+    display: flex;
+    margin: 100px;
+    padding: 40px 60px;
+    align-items: center;
+    justify-content: space-around;
+    color: white;
+    border-radius: 8px;
+}
+.sec4 .container div h3{
+    font-size: 40px;
+}
+.sec4 .container div p{
+    font-size: 20px;
+    letter-spacing: 3px;
+}
+
+.sec4 div a{
+    border: 3px solid white;
+    color: white;
+    border-radius: 6px;
+    padding: 8px 16px;
+}
