@@ -139,3 +139,11 @@ a:hover{
     border-radius: 6px;
     padding: 8px 16px;
 }
+
+
+footer{
+    text-align: center;
+    background: #1F2937;
+    color: white;
+    padding: 20px;
+}
